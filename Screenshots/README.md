@@ -12,6 +12,6 @@ The screenshots demonstrate:
 
 ![PK](PK.png)
 
-![FK and relationships](FK and relationships.png)
+![FK-and-relationships](FK-and-relationships.png)
 
 These screenshots document the actual database structure and its implementation in PostgreSQL using pgAdmin.
